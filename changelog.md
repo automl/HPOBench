@@ -4,6 +4,9 @@
   * Add an interface for Multi-Objective Benchmarks.
   * Add a check for the return values of the objective_functions
     The returned dictionary of the objective functions have to fulfill now some criteria. 
+  * Fix the ML benchmarks (SVM, LR, RF, XGBoost, NN, HistGB):
+    `objective_function` trained on the training and the validation data. It trains on the training data now, so its
+    values change.
 
 # 0.0.10
   * Cartpole Benchmark Version 0.0.4:
